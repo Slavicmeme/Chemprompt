@@ -1,0 +1,41 @@
+name: Chemprompt
+channels:
+  - conda-forge
+  - nvidia
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=2.5.1
+  - pytorch-cuda=12.1
+  - rdkit=2023.09.6
+  - numpy=1.26.4
+  - pandas=2.1.4
+  - scipy=1.15.3
+  - scikit-learn=1.7.2
+  - pip:
+      - deepchem==2.8.0
+      - sentence-transformers==3.3.1
+      - sentencepiece==0.2.0
+      - pytdc==1.1.15
+      - setuptools==80.9.0
+      - transformers==4.50.3
+      # - transformers==4.56.2
+      - huggingface-hub==0.36.2
+      - accelerate==0.33.0
+      - safetensors==0.8.0
+      - xgboost==3.2.0
+      - chemprop==1.6.1
+      - torch-geometric==2.8.0
+      - umap-learn==0.5.12
+      - matplotlib==3.10.9
+      - matplotlib-set-diagrams==0.2.2
+      - shapely==2.1.2
+      - statsmodels==0.14.6
+      - openpyxl==3.1.5
+      - selfies==2.2.0
+      - mordred==1.2.0
+      - tqdm==4.68.4
+      - requests==2.34.2
+      - einops==0.8.2
